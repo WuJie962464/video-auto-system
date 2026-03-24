@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 影视内容自动生产系统
 
 ## 项目概述
@@ -109,3 +110,7 @@
 ## 许可证
 
 本项目采用 MIT 许可证。
+=======
+# video-auto-system
+Learn to use ai to complete video-auto-system
+>>>>>>> ab63768f0c47c7afe7302223c535e4af9a3fe6c0
