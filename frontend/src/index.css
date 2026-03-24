@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #165DFF;
+  --primary-light: #4080FF;
+  --primary-dark: #0E42D2;
+  --success: #00B42A;
+  --warning: #FF7D00;
+  --danger: #F53F3F;
+  --neutral-100: #F7F8FA;
+  --neutral-200: #F2F3F5;
+  --neutral-300: #E5E6EB;
+  --neutral-400: #C9CDD4;
+  --neutral-500: #86909C;
+  --neutral-600: #4E5969;
+  --neutral-700: #1D2129;
+}
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  background-color: var(--neutral-100);
+  color: var(--neutral-700);
+}
+
+/* 自定义工具类 */
+@layer utilities {
+  .card {
+    @apply bg-white rounded-xl shadow-md hover:shadow-lg transition-shadow duration-300;
+  }
+  .btn-primary {
+    @apply bg-primary text-white px-6 py-2 rounded-lg hover:bg-primary-dark transition-colors duration-300;
+  }
+  .btn-secondary {
+    @apply bg-white border border-neutral-300 text-neutral-600 px-6 py-2 rounded-lg hover:bg-neutral-100 transition-colors duration-300;
+  }
+  .input-base {
+    @apply w-full px-4 py-2 border border-neutral-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/40 focus:border-primary transition-all duration-200;
+  }
+  .nav-link {
+    @apply px-4 py-2 rounded-lg hover:bg-neutral-100 transition-colors duration-200;
+  }
+  .nav-link.active {
+    @apply bg-primary/10 text-primary font-medium;
+  }
+}
